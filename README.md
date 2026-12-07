@@ -1,100 +1,101 @@
 
-# Hi, I'm Nuriddin Domonov 👋
+<div align="center">
 
-### AI Engineer | Python Developer | Machine Learning & Backend
+# Nuriddin Domonov
 
-I am an aspiring AI Engineer focused on building practical AI solutions, intelligent applications, and scalable backend systems.
+### AI Engineer | Python Backend Developer
 
-My interests include Machine Learning, Deep Learning, Large Language Models, Retrieval-Augmented Generation (RAG), Computer Vision, and Backend Development.
+Building intelligent systems with AI, Machine Learning, LLMs and Computer Vision.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/nuriddindomonov68)
+[![Location](https://img.shields.io/badge/Location-Tashkent-blue?style=for-the-badge&logo=googlemaps)](https://github.com/nuriddindomonov68)
+
+</div>
 
 ---
 
-## 🚀 Technical Skills
+## 👨‍💻 About Me
 
-**Programming**
-- Python
-- SQL
-- Object-Oriented Programming
+I'm a Python developer focused on Artificial Intelligence and Backend Engineering.
 
-**AI & Machine Learning**
-- NumPy, Pandas, Scikit-learn
-- PyTorch
-- TensorFlow
-- CNN, RNN, LSTM
-- XGBoost, CatBoost
+My main interests are:
 
-**Generative AI**
-- LLM Integration
+- Machine Learning and Deep Learning
+- Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- LangChain
-- Hugging Face
-- ChromaDB
-- Ollama
-- Embeddings & Vector Search
+- Computer Vision and Multimodal AI
+- Building AI-powered backend applications
 
-**Computer Vision**
-- OpenCV
-- YOLO
-- Image Processing
-- Object Detection
-
-**Backend & Tools**
-- FastAPI
-- PostgreSQL
-- SQLAlchemy
-- Git & GitHub
-- Docker
+I enjoy turning AI technologies into practical software solutions.
 
 ---
 
-## 🧠 Areas of Focus
+## 🛠️ Technical Skills
 
-- Building AI-powered applications
-- Developing RAG-based intelligent assistants
-- Integrating LLMs into backend systems
-- Computer Vision and object detection
-- Machine Learning model development
+### Programming & Backend
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+### Machine Learning & Deep Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+### Generative AI & Computer Vision
+
+![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 📌 Featured Projects
+## 🚀 Featured Projects
 
-Projects are being organized and documented.
-
-- **BizPilot AI** — AI-powered Telegram business assistant.
-- **AI RAG Assistant** — Document-based intelligent question-answering system.
-- **Computer Vision** — YOLO-based object detection and monitoring.
+| Project | Description | Technologies |
+|---|---|---|
+| BizPilot AI | AI-powered Telegram business assistant | Python, LLM, Telegram |
+| RAG Assistant | Document-based AI question answering | RAG, ChromaDB, LLM |
+| Computer Vision | Object detection and video monitoring | YOLO, OpenCV, PyTorch |
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nuriddindomonov68&show_icons=true&theme=tokyonight)
+<div align="center">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nuriddindomonov68&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nuriddindomonov68&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nuriddindomonov68&layout=compact&theme=tokyonight&hide_border=true)
+
+![Streak](https://streak-stats.demolab.com?user=nuriddindomonov68&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
-## 📫 Connect With Me
+## 📫 Contact
 
 - GitHub: [@nuriddindomonov68](https://github.com/nuriddindomonov68)
+- Location: Tashkent, Uzbekistan
 
 ---
 
-*Building intelligent systems, one project at a time.*
-## Hi there 👋
+<div align="center">
 
-<!--
-**nuriddindomonov68/nuriddindomonov68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Building the future with Artificial Intelligence.**
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
